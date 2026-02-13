@@ -21,7 +21,7 @@ const Gallery = () => {
     <PageTransition>
       <div className="min-h-screen flex flex-col items-center px-4 py-12 relative z-10">
         <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-2">
-          📸 My Beautiful Muse
+          📸 Beautiful Kemi
         </h2>
         <p className="font-script text-lg text-muted-foreground mb-8">
           Every picture tells a story of your beauty
