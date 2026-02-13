@@ -43,7 +43,7 @@ const Welcome = () => {
           className="max-w-lg mb-10"
         >
           <p className="text-lg md:text-xl text-foreground/80 font-body leading-relaxed">
-            Before you lies a journey — not of miles, but of words. Each page is a room in my heart
+            Before you lies a journey not of miles, but of words. Each page is a room in my heart
             that I've opened just for you. Take your time. Feel every word. Because every single one
             was written with you breathing through my thoughts.
           </p>
